@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found | Yuval Dig</title>
+    <meta name="description" content="The requested page could not be found." />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#f1f1ed" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'" />
+    <style>
+      *{box-sizing:border-box}body{margin:0;background:#f4eee6;color:#2a2027;font:17px/1.6 Arial,sans-serif}.shell{width:min(920px,calc(100vw - 40px));margin:auto}a:focus-visible{outline:3px solid #a83c31;outline-offset:4px;box-shadow:0 0 0 6px #fff}.skip-link{position:fixed;z-index:10;top:10px;left:10px;padding:10px 14px;transform:translateY(-160%);background:#2a2027;color:#fff}.skip-link:focus{transform:none}.site-header{min-height:82px;display:flex;align-items:center;border-bottom:1px solid #cfc4ba}.site-header a{color:inherit;font-weight:700;text-decoration:none}.main{min-height:calc(100vh - 174px);padding:88px 0}.code{margin:0;color:#9e392f;font-size:12px;font-weight:700;letter-spacing:.12em}.main h1{max-width:12ch;margin:18px 0 0;font-size:clamp(50px,8vw,88px);font-weight:500;line-height:1.03;letter-spacing:-.03em}.main p{max-width:620px;margin:26px 0 0;color:#6f6568}.actions{margin-top:38px;display:flex;flex-wrap:wrap;gap:14px 26px}.actions a{min-height:48px;display:inline-flex;align-items:center;color:inherit;font-weight:700}.actions .primary{padding:0 20px;background:#c94b3c;color:#fff;text-decoration:none}.site-footer{min-height:92px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid #cfc4ba;font-size:13px}@media(max-width:620px){.main{padding:60px 0}.site-footer{min-height:78px}}
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header shell"><a data-home href="/">Yuval Dig</a></header>
+    <main class="main shell" id="main" tabindex="-1">
+      <p class="code">404</p>
+      <h1>That page isn’t here.</h1>
+      <p>The address may have changed. You can return to the portfolio or go straight to the work experience.</p>
+      <div class="actions"><a class="primary" data-home href="/">Return home</a><a data-experience href="/#experience">See experience</a></div>
+    </main>
+    <footer class="site-footer shell"><p>Yuval Dig</p><p>Technical Product Manager</p></footer>
+    <script>
+      const parts = location.pathname.split('/').filter(Boolean);
+      const base = location.hostname.endsWith('.github.io') && parts.length ? `/${parts[0]}/` : '/';
+      document.querySelectorAll('[data-home]').forEach((link) => { link.href = base; });
+      document.querySelector('[data-experience]').href = `${base}#experience`;
+    </script>
+  </body>
+</html>

@@ -20,6 +20,20 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media(forced-colors:active){:focus-visible{outline:3px solid CanvasText;box-shadow:none}.status span,.mobility span{forced-color-adjust:auto}}
 
+/* Premium pass: compact mobile navigation and explicit evidence actions. */
+.nav-compact{display:none}
+.build-action{grid-column:4;align-self:end;justify-self:start;min-height:44px;display:inline-flex;align-items:center;color:var(--paper-light);font-size:13px;font-weight:600}
+.mobile-nav{display:none}
+@media(max-width:620px){
+  .wordmark span{display:none}
+  .site-header{gap:12px}
+  .site-header nav{gap:6px;flex:1;justify-content:flex-end}
+  .site-header nav a{font-size:10px;white-space:nowrap}
+  .site-header nav a:first-child,.site-header nav a:nth-child(2),.site-header nav a:nth-child(3),.site-header nav a:nth-child(4){display:inline-flex}
+  .nav-wide{display:none}.nav-compact{display:inline}
+  .build-action{grid-column:auto;align-self:start}
+}
+
 /* Release refinements: accessible metadata and one consistent translation grammar. */
 :root{--coral-text:#9e392f;--stone:#6f6568}
 .hero-meta .kicker,.section-number,.case-label,.role-detail dt{color:var(--coral-text)}
@@ -55,3 +69,17 @@
   .mobility{font-size:13px}
 }
 @media(max-width:360px){.site-header nav a{font-size:11px}.site-header nav{gap:6px}.wordmark{gap:8px}}
+
+/* Final mobile override: keep the full section map visible at phone widths. */
+@media(max-width:620px){
+  .wordmark span{display:none}
+  .site-header .desktop-nav{display:none}
+  .mobile-nav{display:block;position:relative;margin-left:auto}
+  .mobile-nav summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-size:12px;font-weight:600;list-style:none}
+  .mobile-nav summary::-webkit-details-marker{display:none}
+  .mobile-nav summary::after{content:"+";margin-left:8px;font-size:16px;font-weight:400}
+  .mobile-nav[open] summary::after{content:"×"}
+  .mobile-nav nav{position:absolute;z-index:5;right:0;top:54px;min-width:190px;padding:8px 18px;background:var(--paper-light);border:1px solid var(--ink);box-shadow:6px 6px 0 var(--apricot);display:grid;gap:0}
+  .mobile-nav nav a{min-height:44px;display:flex;align-items:center;font-size:14px;font-weight:600;text-decoration:none}
+  .build-action{grid-column:auto;align-self:start}
+}

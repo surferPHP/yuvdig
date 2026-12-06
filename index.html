@@ -25,7 +25,8 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header shell">
       <a class="wordmark" href="#top" aria-label="Yuval Dig, home"><img src="logo.svg" alt="" width="36" height="28" /><span>Yuval Dig</span></a>
-      <nav aria-label="Primary navigation"><a href="#proof">Selected work</a><a href="#experience">Experience</a><a href="#builds">Builds</a><a href="#contact">Contact</a></nav>
+      <nav class="desktop-nav" aria-label="Primary navigation"><a href="#proof">Selected work</a><a href="#experience">Experience</a><a href="#builds">Builds</a><a href="#contact">Contact</a></nav>
+      <details class="mobile-nav"><summary>Menu</summary><nav aria-label="Mobile navigation"><a href="#proof">Selected work</a><a href="#experience">Experience</a><a href="#builds">Builds</a><a href="#contact">Contact</a></nav></details>
     </header>
 
     <main id="main" tabindex="-1">
@@ -37,7 +38,7 @@
         <div class="hero-copy">
           <h1 id="hero-title">I turn complex customer needs into product decisions <em>engineering can ship.</em></h1>
           <div class="hero-bottom">
-            <div class="hero-intro"><p>My work starts with the customer conversation and stays with the problem through API behaviour, scope, acceptance and release.</p><p class="mobility"><span aria-hidden="true"></span>EU citizen · No EU sponsorship required · Open to relocation</p></div>
+            <div class="hero-intro"><p>Technical product leader for integration-heavy products. I work with customers and engineering to turn messy requirements into scoped, testable releases.</p><p class="mobility"><span aria-hidden="true"></span>EU citizen · No EU sponsorship required · Open to relocation</p></div>
             <div class="hero-links"><a class="primary-link" href="#proof">See a work example</a><a href="mailto:YuvalDigmal@gmail.com?subject=Technical%20product%20opportunity">Email</a><a href="https://www.linkedin.com/in/yuval-digmal-557176101/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></div>
           </div>
         </div>
@@ -52,7 +53,7 @@
         </header>
         <div class="translation-case" aria-label="A professional example showing how duplicate product rules were consolidated">
           <div class="case-stage case-signal"><p class="case-label">What arrived</p><h3>Two rule sets that described almost the same data.</h3><ul><li>Duplicate maintenance</li><li>Inconsistent field names</li><li>A missing-field gap</li></ul></div>
-          <div class="case-stage case-decision"><div class="translation-mark" aria-hidden="true"><span></span></div><p class="case-label">What I made clear</p><h3>Fourteen of fifteen fields meant the same thing.</h3><dl><div><dt>Keep</dt><dd>One shared set of filters and pricing rules</dd></div><div><dt>Leave alone</dt><dd>Analytics, stored data and the lead page</dd></div><div><dt>Define</dt><dd>Which response wins when both products answer</dd></div></dl></div>
+          <div class="case-stage case-decision"><div class="translation-mark" aria-hidden="true"><span></span></div><p class="case-label">What I made clear</p><h3>Fourteen of fifteen fields meant the same thing.</h3><dl><div><dt>My role</dt><dd>Turned customer and partner requirements into release scope and acceptance checks</dd></div><div><dt>Keep</dt><dd>One shared set of filters and pricing rules</dd></div><div><dt>Leave alone</dt><dd>Analytics, stored data and the lead page</dd></div><div><dt>Define</dt><dd>Which response wins when both products answer</dd></div></dl></div>
           <div class="case-stage case-result"><p class="case-label">What moved forward</p><h3>One rule set replaced two.</h3><p>Three focused stories were delivered. A fourth was removed after the scope review showed it added risk without solving the maintenance problem.</p><p class="proof-note">Customer and commercial details are omitted.</p></div>
         </div>
       </section>
@@ -76,9 +77,9 @@
       <section class="builds" id="builds" aria-labelledby="builds-title"><div class="shell">
         <header class="section-intro builds-intro"><div><p class="section-number">03 / Personal builds</p></div><div><h2 id="builds-title">Small tools for decisions I wanted to make better.</h2><p>These are independent projects, not client work. Each one has a clear boundary and an honest status.</p></div></header>
         <div class="build-list">
-          <article><header><p>Private working build</p><h3>JobHuntAgent</h3></header><p>Finds relevant roles, removes duplicates, tracks the source and produces a report I can actually review.</p><dl><div><dt>Built around</dt><dd>Source tracking and classification logic</dd></div><div><dt>Boundary</dt><dd>It does not submit applications</dd></div></dl><p class="build-status">Walkthrough available</p></article>
-          <article><header><p>Working local application</p><h3>Portfolio Coach</h3></header><p>Shows where an investment allocation has drifted and models where new cash could move it closer to plan.</p><dl><div><dt>Built around</dt><dd>A before-and-after decision view</dd></div><div><dt>Boundary</dt><dd>Planning support, not trade execution</dd></div></dl><p class="build-status">No public demo yet</p></article>
-          <article><header><p>Working prototype</p><h3>Catalog Health Monitor</h3></header><p>Compares supplier files and brings unusual price or stock changes to a person before publication.</p><dl><div><dt>Built around</dt><dd>Readable anomaly review</dd></div><div><dt>Boundary</dt><dd>Human approval and no catalog writes</dd></div></dl><p class="build-status">Tested locally with synthetic CSV files</p></article>
+          <article><header><p>Private working build</p><h3>JobHuntAgent</h3></header><p>Finds relevant roles, removes duplicates, tracks the source and produces a report I can actually review.</p><dl><div><dt>Built around</dt><dd>Source tracking and classification logic</dd></div><div><dt>Boundary</dt><dd>It does not submit applications</dd></div></dl><p class="build-status">Private walkthrough available</p><a class="build-action" href="mailto:YuvalDigmal@gmail.com?subject=JobHuntAgent%20walkthrough">Request the walkthrough</a></article>
+          <article><header><p>Working local application</p><h3>Portfolio Coach</h3></header><p>Shows where an investment allocation has drifted and models where new cash could move it closer to plan.</p><dl><div><dt>Built around</dt><dd>A before-and-after decision view</dd></div><div><dt>Boundary</dt><dd>Planning support, not trade execution</dd></div></dl><p class="build-status">No public demo yet</p><a class="build-action" href="mailto:YuvalDigmal@gmail.com?subject=Portfolio%20Coach%20decision%20flow">Ask about the decision flow</a></article>
+          <article><header><p>Working prototype</p><h3>Catalog Health Monitor</h3></header><p>Compares supplier files and brings unusual price or stock changes to a person before publication.</p><dl><div><dt>Built around</dt><dd>Readable anomaly review</dd></div><div><dt>Boundary</dt><dd>Human approval and no catalog writes</dd></div></dl><p class="build-status">Tested locally with synthetic CSV files</p><a class="build-action" href="mailto:YuvalDigmal@gmail.com?subject=Catalog%20Health%20Monitor%20demo">Ask about the demo</a></article>
         </div>
       </div></section>
 

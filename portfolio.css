@@ -30,6 +30,9 @@
 .role-block p{max-width:62ch;color:var(--muted);font-size:16px}
 @media(min-width:951px){.hero{min-height:620px}.hero-bottom{margin-top:48px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Keep the highlighted Outbrain row on the same text grid as its neighbours. */
+.incident-line .intervention{padding-inline:0}
 @media(forced-colors:active){:focus-visible{outline:3px solid CanvasText;box-shadow:none}.status span,.mobility span{forced-color-adjust:auto}}
 
 /* Premium pass: compact mobile navigation and explicit evidence actions. */

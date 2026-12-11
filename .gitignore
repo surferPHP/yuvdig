@@ -1,0 +1,13 @@
+# Private files
+private-assets/
+
+# OS / editor noise
+.DS_Store
+.vscode/
+codex/
+
+# Build output
+dist/
+
+# Internal notes
+docs/

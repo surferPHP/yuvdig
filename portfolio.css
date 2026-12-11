@@ -37,7 +37,7 @@
 .build-action{grid-column:4;align-self:end;justify-self:start;min-height:44px;display:inline-flex;align-items:center;color:var(--paper-light);font-size:13px;font-weight:600}
 .mobile-nav{display:none}
 @media(max-width:620px){
-  .wordmark span{display:none}
+  .wordmark span{display:inline;font-size:13px;white-space:nowrap}
   .site-header{gap:12px}
   .site-header nav{gap:6px;flex:1;justify-content:flex-end}
   .site-header nav a{font-size:10px;white-space:nowrap}
@@ -84,7 +84,12 @@
 
 /* Final mobile override: keep the full section map visible at phone widths. */
 @media(max-width:620px){
-  .wordmark span{display:none}
+  .wordmark span{display:inline;font-size:13px;white-space:nowrap}
+  .site-header,.hero,.hero-copy,.hero-bottom,.hero-intro,.hero-links,.translation-strip .shell,.proof,.experience,.builds,.fit,.standards,.contact,.site-footer{min-width:0;max-width:100%}
+  .hero-copy,.hero-bottom,.hero-intro{width:100%}
+  .hero-intro>p:first-child,.mobility{overflow-wrap:anywhere}
+  .hero{row-gap:24px}
+  .hero h1{margin-top:0}
   .site-header .desktop-nav{display:none}
   .mobile-nav{display:block;position:relative;margin-left:auto}
   .mobile-nav summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-size:12px;font-weight:600;list-style:none}
